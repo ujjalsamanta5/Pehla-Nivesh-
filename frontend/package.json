@@ -1,0 +1,8 @@
+{
+  "name": "pehla-nivesh-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {"dev": "vite --host", "build": "vite build", "test": "vitest"},
+  "dependencies": {"react": "^18.3.1", "react-dom": "^18.3.1", "react-router-dom": "^6.26.0", "i18next": "^23.0.0", "react-i18next": "^14.0.0", "recharts": "^2.12.0", "zustand": "^4.5.0"},
+  "devDependencies": {"vite": "^5.4.0", "@vitejs/plugin-react": "^4.3.0", "vitest": "^2.0.0"}
+}
